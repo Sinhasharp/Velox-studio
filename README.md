@@ -138,7 +138,7 @@ Returns system diagnostic information, including tool versions and paths.
   "ytdlpVersion": "2024.12.23",
   "ffmpegAvailable": true,
   "ffmpegVersion": "ffmpeg version 7.0.2...",
-  "downloadsPath": "S:\\YT-dlpUI\\downloads",
+  "downloadsPath": "/path/to/Velox-Studio/downloads",
   "platform": "win32"
 }
 ```
@@ -159,7 +159,7 @@ Opens the download folder or specified path in the native file explorer.
 **Request Body:**
 ```json
 {
-  "folder": "S:\\YT-dlpUI\\downloads"
+  "folder": "/path/to/Velox-Studio/downloads"
 }
 ```
 
@@ -177,7 +177,7 @@ Connect to `ws://localhost:3001/ws` for real-time task management.
   "payload": {
     "url": "https://www.youtube.com/watch?v=EXAMPLE",
     "cliArgs": "-f bestvideo+bestaudio --merge-output-format mp4",
-    "downloadPath": "S:\\YT-dlpUI\\downloads"
+    "downloadPath": "/path/to/Velox-Studio/downloads"
   }
 }
 ```
