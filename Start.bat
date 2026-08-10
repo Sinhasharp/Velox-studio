@@ -18,3 +18,8 @@ if not exist "node_modules" (
 
 :: Run the server
 node server/server.js
+if errorlevel 1 (
+    echo.
+    echo [ERROR] Server exited with an error.
+    pause
+)

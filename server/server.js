@@ -266,7 +266,7 @@ function startServer(port) {
         
         // Ensure --newline and --progress-template are always appended
         const progressTemplate = '--newline --progress-template "download:[PROGRESS]%(progress._percent_str)s|%(progress._speed_str)s|%(progress._eta_str)s|%(progress._total_bytes_str)s|%(progress.filename)s"';
-        const finalArgsString = cliArgs ? `${cliArgs} ${progressTemplate}` : defaultArgs.join(' ');
+        const finalArgsString = cliArgs ? `${cliArgs} ${progressTemplate}` : progressTemplate;
         const fullCommandLine = `yt-dlp ${finalArgsString} "${url}"`;
 
         ws.send(JSON.stringify({
